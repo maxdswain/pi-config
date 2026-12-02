@@ -1,0 +1,20 @@
+# Private and machine-local Pi state
+/auth.json
+/trust.json
+/models-store.json
+/sessions/
+/bin/
+/git/
+/npm/
+/packages/
+/.pi/
+.env
+.env.*
+!.env.example
+
+# Generated files and extension logs
+node_modules/
+__pycache__/
+*.py[cod]
+logs/
+*.log

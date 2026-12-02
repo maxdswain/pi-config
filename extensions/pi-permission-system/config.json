@@ -1,0 +1,26 @@
+{
+  "permission": {
+    "*": "allow",
+    "path": {
+      "*": "allow",
+      "*.env": "deny",
+      "*.env.*": "deny",
+      "*.env.example": "allow"
+    },
+    "external_directory": "ask",
+    "bash": {
+      "*": "ask",
+      "rm -rf *": "deny",
+      "sudo *": "deny",
+      "curl *": "ask",
+      "npm run build": "allow",
+      "poe types": "allow",
+      "poe lint": "allow",
+      "poe format *": "allow",
+      "poe test": "allow"
+    }
+  },
+  "debugLog": false,
+  "permissionReviewLog": true,
+  "yoloMode": true
+}

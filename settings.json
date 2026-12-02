@@ -1,0 +1,11 @@
+{
+  "theme": "dark",
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-6.2-astra",
+  "defaultThinkingLevel": "high",
+  "packages": [
+    "npm:@tintinweb/pi-tasks@0.9.1",
+    "npm:pi-codex-search@0.1.6",
+    "git:github.com/amosblomqvist/pi-observational-memory@78a1efcfdd46332253fb289724f05b26dfc7769e"
+  ]
+}
