@@ -3,6 +3,12 @@
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.2-astra",
   "defaultThinkingLevel": "high",
+  "observational-memory": {
+    "models": {
+      "observer": { "provider": "openai-codex", "id": "gpt-6-luna", "thinking": "low" },
+      "consolidator": { "provider": "openai-codex", "id": "gpt-6.2-sol", "thinking": "medium" }
+    }
+  },
   "packages": [
     "npm:@tintinweb/pi-tasks@0.9.1",
     "npm:pi-codex-search@0.1.6",
