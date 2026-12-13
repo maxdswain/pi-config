@@ -7,7 +7,7 @@ My personal setup for the [Pi coding agent](https://pi.dev). I use it as the `~/
 | Extension | What it does |
 | --- | --- |
 | [Interactive subagents](extensions/subagents/) | Runs a worker, scout, or researcher in its own terminal pane. Start Pi inside tmux or Herdr; the extension picks the backend automatically. Adapted from [pi-interactive-subagents](https://github.com/amosblomqvist/pi-interactive-subagents). |
-| [Browser](extensions/browser/README.md) | Drives headless Chromium to interact with pages, inspect console and network activity, and take screenshots. |
+| [Browser](https://github.com/maxdswain/pi-extensions/tree/main/packages/pi-browser) | Enable with `/browser on` to drive Chromium, inspect pages and network activity, and take screenshots. |
 | [Web fetch](extensions/web-fetch/) | Fetches a URL and returns its readable content as Markdown. |
 | [Ask user question](extensions/ask-user-question.ts) | Lets the agent pause and ask you a question with selectable answers. |
 | [Context](extensions/context.ts) | Adds `/context` to visualize how much of the context window is in use. |
@@ -27,6 +27,5 @@ If you're using my [dotfiles](https://github.com/maxdswain/.dotfiles), skip the 
 
 ```sh
 npm ci --prefix extensions/web-fetch
-(cd extensions/browser && npm ci && npx playwright-core install chromium)
 pi
 ```

@@ -13,6 +13,7 @@
     "npm:@tintinweb/pi-tasks@0.9.1",
     "npm:pi-codex-search@0.1.6",
     "npm:@narumitw/pi-usage@0.71.2",
+    "git:github.com/maxdswain/pi-extensions",
     "git:github.com/amosblomqvist/pi-observational-memory@78a1efcfdd46332253fb289724f05b26dfc7769e"
   ]
 }
