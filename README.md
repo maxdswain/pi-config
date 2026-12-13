@@ -12,7 +12,7 @@ My personal setup for the [Pi coding agent](https://pi.dev). I use it as the `~/
 | [Ask user question](extensions/ask-user-question.ts) | Lets the agent pause and ask you a question with selectable answers. |
 | [Context](extensions/context.ts) | Adds `/context` to visualize how much of the context window is in use. |
 
-The [PDF reader skill](skills/pdf-reader/SKILL.md) extracts, searches, and renders PDF pages. [settings.json](settings.json) selects OpenAI Codex with high thinking and pins three Pi packages: `pi-tasks`, `pi-codex-search`, and [observational memory](https://github.com/amosblomqvist/pi-observational-memory) (`/om on` to enable it for a session).
+The [PDF reader skill](skills/pdf-reader/SKILL.md) extracts, searches, and renders PDF pages. [settings.json](settings.json) selects `openai-codex/gpt-6.3-astra` with high thinking and pins four Pi packages: `pi-tasks`, `pi-codex-search`, [pi-usage](https://github.com/narumiruna/pi-extensions/tree/main/packages/pi-usage) (`/usage` shows provider usage and limits), and [observational memory](https://github.com/amosblomqvist/pi-observational-memory) (`/om on` to enable it for a session).
 
 ## Use this config
 
